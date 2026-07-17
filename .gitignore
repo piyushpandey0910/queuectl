@@ -1,0 +1,23 @@
+# Maven build output
+target/
+
+# Compiled class files
+*.class
+
+# SQLite database files (job queue data - shouldn't be in git)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
